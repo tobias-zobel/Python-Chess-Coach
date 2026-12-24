@@ -1,0 +1,23 @@
+[Event "rated rapid game"]
+[Site "https://lichess.org/game/hJOspDEA"]
+[Date "2026.12.22"]
+[Round "-"]
+[White "sirtuggg"]
+[Black "TobiZ0"]
+[Result "0-1"]
+[GameId "hJOspDEA"]
+[UTCDate "2026.12.22"]
+[UTCTime "15:25:04"]
+[WhiteElo "1697"]
+[BlackElo "1753"]
+[WhiteRatingDiff "-7"]
+[BlackRatingDiff "+5"]
+[Variant "Standard"]
+[TimeControl "900+10"]
+[ECO "B13"]
+[Opening "Caro-Kann Defense: Exchange Variation"]
+[Termination "Normal"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3 e5 7. dxe5 Nxe5 8. Qe2 Bd6 9. f4 O-O 10. fxe5 Bxe5 11. Be3 Re8 12. Nd2 d4 13. Bf2 dxc3 14. Ngf3 cxd2+ 15. Nxd2 Bxb2 16. Rd1 Qxd3 17. Qxe8+ Nxe8 0-1
+
+
