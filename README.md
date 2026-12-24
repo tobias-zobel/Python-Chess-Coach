@@ -21,6 +21,6 @@ Python script that detects chess blunders from PGN files using Stockfish and gen
    pip install chess google-genai python-dotenv
 
 ## Todo / Ideas
-  o add svg boards (visualization) for better understanding and better workflow
-  o maybe a simple web ui for drag and drop pgn
-  o creating profiles for better learning recommendations 
+  - add svg boards (visualization) for better understanding and better workflow
+  - maybe a simple web ui for drag and drop pgn
+  - creating profiles for better learning recommendations 
